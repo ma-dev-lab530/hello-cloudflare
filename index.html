@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>你好，我是 Ma</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: #0f172a; color: #f1f5f9; padding: 24px;
+    }
+    main { max-width: 560px; text-align: center; }
+    .tag {
+      display: inline-block; font-size: 13px; color: #fbbf24;
+      border: 1px solid #fbbf24; border-radius: 999px; padding: 4px 12px; margin-bottom: 20px;
+    }
+    h1 { font-size: 40px; line-height: 1.2; margin: 0 0 12px; }
+    p { color: #94a3b8; line-height: 1.8; margin: 0 0 24px; }
+    .links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    a {
+      color: #f1f5f9; text-decoration: none; border: 1px solid #334155;
+      border-radius: 10px; padding: 10px 18px; font-size: 14px;
+    }
+    a.primary { background: #f97316; border-color: #f97316; }
+    small { display: block; margin-top: 28px; color: #64748b; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="tag">Deployed on Cloudflare</span>
+    <h1>你好，我是 Ma 👋</h1>
+    <p>这是我的第一个部署上线的项目。<br />代码在 GitHub，网站跑在 Cloudflare 上。</p>
+    <div class="links">
+      <a class="primary" href="https://github.com/ma-dev-lab530">我的 GitHub</a>
+      <a href="https://developers.cloudflare.com/pages/">Cloudflare Pages</a>
+    </div>
+    <small id="now"></small>
+  </main>
+  <script>
+    document.getElementById('now').textContent =
+      '页面加载时间：' + new Date().toLocaleString('zh-CN', { timeZone: 'Asia/Shanghai' });
+  </script>
+</body>
+</html>
